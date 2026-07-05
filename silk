@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Science of Silk</title>
+<style>
+  html,body{margin:0;height:100%;background:#F5EDE0;font-family:Georgia,serif;}
+  .wrap{max-width:960px;margin:0 auto;padding:24px 16px;}
+  h1{color:#3A2A1E;font-style:italic;font-weight:500;font-size:28px;margin:0 0 4px;}
+  p{color:#5A4433;font-size:15px;margin:0 0 18px;}
+  .player{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;
+          box-shadow:0 12px 40px rgba(90,60,30,.18);}
+  .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>The Science of Silk</h1>
+    <p>The full masterclass — foam to finished pour. Best watched start to finish once, then dip back into any section as you practice.</p>
+    <div class="player">
+      <iframe src="https://iframe.mediadelivery.net/embed/697788/e407ee1a-ee73-4711-96f0-31f5c297105a?autoplay=false&preload=true&responsive=true"
+              loading="lazy"
+              allow="accelerometer;gyroscope;encrypted-media;picture-in-picture;fullscreen"
+              allowfullscreen="true"></iframe>
+    </div>
+  </div>
+</body>
+</html>
